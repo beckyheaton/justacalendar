@@ -1,16 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Just a Calendar</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just a calendar</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <link rel="stylesheet" href="styles.css"> 
-    <link rel="icon" href="assets/forrestScene2.png" type="image/png">
 </head>
 
-<body>  
-    
-    <img src="assets/forrestScene2.png" alt="becky">
+<body>
+    <div id="content">
+        <!-- #content, in styling/JS -->
+        <!-- This is only used in code-using-table.js -->
+        <table id="table">
+            <tr>
+            </tr>
+        </table>
+    </div>
 
-    <script src="scripts.js"></script>
+    <!-- Javascript goes here... sorry we're using jquery -->
+    <script src="//code.jquery.com/jquery-3.6.0.min.js" type="text/javascript"></script>
+    <script src="scripts/code-table.js" type="text/javascript"></script>
 </body>
 </html>
